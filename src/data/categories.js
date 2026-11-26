@@ -66,8 +66,9 @@ export const businessCategories = [
   {
     id: "business-1",
     name: "BIZ MUN",
+    image: "/src/assets/categories/bizmun.png",
     introduction:
-      "Your standard MUN but with a business twist.",
+      "Your standard MUN but with a entrepreneurial twist.",
     description:
       "This category redefines the traditional Model United Nations (MUN), as instead of representing countries, delegates take on the roles of renowned CEOs from leading global corporations. To guide participants, a comprehensive study guide will be provided in advance. This guide offers detailed insights into the global challenge that will serve as the central focus of the conference. It includes background information, industry-specific perspectives, and an overview of each CEO’ s company and strategic interests, ensuring that delegates are well-prepared to navigate the committee ’ s complex discussions",
     rules:

@@ -36,7 +36,15 @@ export default function ExpandedCategory({ category, onSelect }) {
         aria-label={`Close ${category.name}`}
       >
         <span className="category-name">{category.name}</span>
-        <span className="detail-intro">{category.introduction}</span>
+<span className="detail-intro">{category.introduction}</span>
+
+{category.image && (
+  <img
+    className="detail-graphic"
+    src={category.image}
+    alt={`${category.name} graphic`}
+  />
+)}
       </motion.button>
 
       <motion.button
