@@ -321,3 +321,12 @@
   line-height: 1.65;
   margin-bottom: 8px;
 }
+
+.detail-graphic {
+  display: block;
+  width: 80%;
+  max-height: 220px;
+  object-fit: contain;
+  margin: 28px auto 0;
+}
+
